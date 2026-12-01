@@ -72,12 +72,6 @@ I'm **Ram**, a full-stack engineer and native Android developer. I build scalabl
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamXCat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages"/>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RamXCat/RamXCat/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RamXCat/RamXCat/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/RamXCat/RamXCat/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
 ---
 
 <p align="center"><i>Built for utility, structural security, and systems performance. ⚡</i></p>
